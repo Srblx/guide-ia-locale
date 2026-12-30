@@ -1,0 +1,44 @@
+site_name: Guide de l’IA locale
+site_description: Choisir, installer et exploiter des modèles IA sur son PC
+site_url: ''
+theme:
+  name: material
+  language: fr
+  custom_dir: overrides
+  features:
+    - navigation.sections
+    - navigation.top
+    - content.code.copy
+    - search.suggest
+  palette:
+    - scheme: default
+      toggle:
+        icon: material/weather-night
+        name: Mode sombre
+    - scheme: slate
+      toggle:
+        icon: material/weather-sunny
+        name: Mode clair
+plugins:
+  - search:
+      lang: fr
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - tables
+  - toc:
+      permalink: true
+nav:
+  - Accueil: index.md
+  - Matériel et compatibilité: materiel.md
+  - Comprendre les modèles: modeles.md
+  - Choisir et comparer: benchmarks.md
+  - Installer Ollama: ollama.md
+  - Hugging Face: huggingface.md
+  - Solutions alternatives: alternatives.md
+  - Interfaces avancées: interfaces.md
+  - Performances locales: performances.md
+  - Confidentialité: confidentialite.md
+  - Usages avancés: usages.md
+  - Questions et ressources: questions.md

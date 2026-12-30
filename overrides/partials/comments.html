@@ -1,0 +1,11 @@
+{% if page.meta.comments and config.extra.giscus %}
+<h2>Questions et commentaires</h2>
+<script src="https://giscus.app/client.js"
+ data-repo="{{ config.extra.giscus.repo | e }}"
+ data-repo-id="{{ config.extra.giscus.repo_id | e }}"
+ data-category="{{ config.extra.giscus.category | e }}"
+ data-category-id="{{ config.extra.giscus.category_id | e }}"
+ data-mapping="pathname" data-strict="1" data-reactions-enabled="1"
+ data-emit-metadata="0" data-input-position="top" data-theme="preferred_color_scheme"
+ data-lang="fr" crossorigin="anonymous" async></script>
+{% endif %}
