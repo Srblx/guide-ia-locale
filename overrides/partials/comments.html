@@ -1,11 +1,17 @@
-{% if page.meta.comments and config.extra.giscus %}
-<h2>Questions et commentaires</h2>
-<script src="https://giscus.app/client.js"
- data-repo="{{ config.extra.giscus.repo | e }}"
- data-repo-id="{{ config.extra.giscus.repo_id | e }}"
- data-category="{{ config.extra.giscus.category | e }}"
- data-category-id="{{ config.extra.giscus.category_id | e }}"
- data-mapping="pathname" data-strict="1" data-reactions-enabled="1"
- data-emit-metadata="0" data-input-position="top" data-theme="preferred_color_scheme"
- data-lang="fr" crossorigin="anonymous" async></script>
+{% if page.meta.comments %}
+
+<h2 id="__comments">Questions et commentaires</h2>
+
+<p>
+    Une question, une suggestion ou un problème rencontré ?
+    Partagez votre expérience dans les commentaires ci-dessous.
+    Un compte GitHub est nécessaire pour participer.
+</p>
+
+<script src="https://giscus.app/client.js" data-repo="Srblx/guide-ia-locale" data-repo-id="R_kgDOWoTyVQ"
+    data-category="Announcements" data-category-id="DIC_kwDOWoTyVc4DOy8r" data-mapping="pathname" data-strict="1"
+    data-reactions-enabled="1" data-emit-metadata="0" data-input-position="bottom" data-theme="dark_protanopia"
+    data-lang="fr" data-loading="lazy" crossorigin="anonymous" async>
+    </script>
+
 {% endif %}
