@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 460" width="560" height="460" role="img" aria-labelledby="heroTitle heroDesc">
+  <title id="heroTitle">Réseau neuronal sur une puce locale</title>
+  <desc id="heroDesc">Illustration d’une puce de processeur contenant un réseau de neurones, entourée de nœuds connectés.</desc>
+  <defs>
+    <linearGradient id="chipStroke" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#a5b4fc"/>
+      <stop offset="0.55" stop-color="#c4b5fd"/>
+      <stop offset="1" stop-color="#67e8f9"/>
+    </linearGradient>
+    <linearGradient id="chipFill" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#312e81" stop-opacity="0.65"/>
+      <stop offset="1" stop-color="#1e1b4b" stop-opacity="0.35"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#818cf8" stop-opacity="0.38"/>
+      <stop offset="0.55" stop-color="#7c3aed" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#7c3aed" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .ring { stroke: rgba(165, 180, 252, 0.22); fill: none; stroke-width: 1.5; stroke-dasharray: 4 11; }
+      .pins { stroke: url(#chipStroke); stroke-width: 3.4; stroke-linecap: round; opacity: 0.75; fill: none; }
+      .edge { fill: none; stroke: rgba(165, 180, 252, 0.26); stroke-width: 1.6; }
+      .edge-flow { fill: none; stroke: #67e8f9; stroke-width: 2; stroke-linecap: round; stroke-dasharray: 5 9; animation: flow 3.2s linear infinite; opacity: 0.85; }
+      .node { stroke: rgba(255, 255, 255, 0.45); stroke-width: 1.4; }
+      .pulse { animation: pulse 4.2s ease-in-out infinite; }
+      .pulse--slow { animation-duration: 5.8s; animation-delay: -1.6s; }
+      .pulse--cyan { animation-duration: 3.6s; animation-delay: -0.8s; }
+      .spark { fill: none; stroke: #c7d2fe; stroke-width: 2; stroke-linecap: round; opacity: 0.55; }
+      @keyframes flow { to { stroke-dashoffset: -28; } }
+      @keyframes pulse { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
+      @media (prefers-reduced-motion: reduce) {
+        .edge-flow, .pulse { animation: none; }
+      }
+    </style>
+  </defs>
+
+  <!-- Halo -->
+  <circle cx="280" cy="235" r="215" fill="url(#glow)"/>
+
+  <!-- Orbites et nœuds distants -->
+  <circle class="ring" cx="280" cy="235" r="188"/>
+  <circle class="ring" cx="280" cy="235" r="150" opacity="0.45"/>
+
+  <g class="edge" stroke-dasharray="3 7">
+    <path d="M170 138 L112 163"/>
+    <path d="M390 138 L448 163"/>
+    <path d="M170 332 L112 318"/>
+    <path d="M390 332 L448 318"/>
+    <path d="M280 118 L280 58"/>
+    <path d="M280 352 L280 412"/>
+  </g>
+
+  <g>
+    <circle class="node pulse" cx="112" cy="163" r="7" fill="#818cf8"/>
+    <circle class="node pulse pulse--slow" cx="448" cy="163" r="7" fill="#c4b5fd"/>
+    <circle class="node pulse pulse--cyan" cx="112" cy="318" r="6" fill="#67e8f9"/>
+    <circle class="node pulse pulse--slow" cx="448" cy="318" r="7" fill="#a78bfa"/>
+    <circle class="node pulse pulse--cyan" cx="280" cy="58" r="6" fill="#67e8f9"/>
+    <circle class="node pulse" cx="280" cy="412" r="7" fill="#818cf8"/>
+    <circle class="node pulse pulse--slow" cx="38" cy="235" r="5" fill="#a78bfa"/>
+    <circle class="node pulse pulse--cyan" cx="522" cy="235" r="5" fill="#67e8f9"/>
+  </g>
+
+  <!-- Broches de la puce -->
+  <g class="pins">
+    <path d="M216 124v18M252 124v18M308 124v18M344 124v18"/>
+    <path d="M216 328v18M252 328v18M308 328v18M344 328v18"/>
+    <path d="M162 166h18M162 202h18M162 268h18M162 304h18"/>
+    <path d="M380 166h18M380 202h18M380 268h18M380 304h18"/>
+  </g>
+
+  <!-- Corps de la puce -->
+  <rect x="170" y="132" width="220" height="206" rx="34" fill="url(#chipFill)" stroke="url(#chipStroke)" stroke-width="3"/>
+  <rect x="184" y="146" width="192" height="178" rx="24" fill="rgba(99, 102, 241, 0.08)" stroke="rgba(165, 180, 252, 0.28)" stroke-width="1.5"/>
+
+  <!-- Connexions du réseau de neurones -->
+  <g class="edge">
+    <path d="M226 184 L280 168"/><path d="M226 184 L280 218"/><path d="M226 184 L280 268"/><path d="M226 184 L280 302"/>
+    <path d="M226 234 L280 168"/><path d="M226 234 L280 218"/><path d="M226 234 L280 268"/><path d="M226 234 L280 302"/>
+    <path d="M226 284 L280 168"/><path d="M226 284 L280 218"/><path d="M226 284 L280 268"/><path d="M226 284 L280 302"/>
+    <path d="M280 168 L336 196"/><path d="M280 168 L336 252"/><path d="M280 168 L336 288"/>
+    <path d="M280 218 L336 196"/><path d="M280 218 L336 252"/><path d="M280 218 L336 288"/>
+    <path d="M280 268 L336 196"/><path d="M280 268 L336 252"/><path d="M280 268 L336 288"/>
+    <path d="M280 302 L336 196"/><path d="M280 302 L336 252"/><path d="M280 302 L336 288"/>
+  </g>
+
+  <!-- Signal actif -->
+  <path class="edge-flow" d="M226 234 L280 218 L336 252"/>
+
+  <!-- Neurones -->
+  <g>
+    <circle class="node" cx="226" cy="184" r="8" fill="#818cf8"/>
+    <circle class="node" cx="226" cy="234" r="9" fill="#a5b4fc"/>
+    <circle class="node" cx="226" cy="284" r="8" fill="#818cf8"/>
+    <circle class="node" cx="280" cy="168" r="7" fill="#a78bfa"/>
+    <circle class="node pulse" cx="280" cy="218" r="10" fill="#c4b5fd"/>
+    <circle class="node" cx="280" cy="268" r="7" fill="#a78bfa"/>
+    <circle class="node" cx="280" cy="302" r="6" fill="#a78bfa"/>
+    <circle class="node pulse pulse--cyan" cx="336" cy="196" r="8" fill="#67e8f9"/>
+    <circle class="node" cx="336" cy="252" r="9" fill="#22d3ee"/>
+    <circle class="node pulse pulse--cyan" cx="336" cy="288" r="7" fill="#67e8f9"/>
+  </g>
+
+  <!-- Détails lumineux -->
+  <g class="spark">
+    <path d="M76 96v14M69 103h14"/>
+    <path d="M494 372v12M488 378h12"/>
+    <circle cx="470" cy="86" r="2.4" fill="#c7d2fe" stroke="none"/>
+    <circle cx="92" cy="392" r="2" fill="#67e8f9" stroke="none"/>
+  </g>
+</svg>

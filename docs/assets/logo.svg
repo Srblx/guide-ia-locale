@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Guide de l’IA locale">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4f46e5"/>
+      <stop offset="0.55" stop-color="#6d28d9"/>
+      <stop offset="1" stop-color="#7c3aed"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.3"/>
+      <stop offset="0.55" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#bg)"/>
+  <rect width="64" height="64" rx="16" fill="url(#shine)"/>
+  <g fill="none" stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke-width="2.4" opacity="0.95">
+      <path d="M25 12v7M39 12v7M25 45v7M39 45v7M12 25h7M12 39h7M45 25h7M45 39h7"/>
+      <rect x="19" y="19" width="26" height="26" rx="7"/>
+    </g>
+    <path d="M26 27l12 5M26 37l12-5" stroke-width="1.8" opacity="0.9"/>
+  </g>
+  <g fill="#ffffff">
+    <circle cx="26" cy="27" r="2.7"/>
+    <circle cx="26" cy="37" r="2.7"/>
+    <circle cx="38" cy="32" r="3"/>
+  </g>
+</svg>

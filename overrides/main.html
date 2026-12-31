@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+
+{% block content %}
+  {% if not page.is_homepage %}
+    <nav class="gx-breadcrumb" aria-label="Fil d’Ariane">
+      <a href="{{ nav.homepage.url | url }}">Accueil</a>
+      {% if page.parent and page.parent.children[0] != page %}
+        <span aria-hidden="true">/</span>
+        <a href="{{ page.parent.children[0].url | url }}">{{ page.parent.title }}</a>
+      {% endif %}
+      <span aria-hidden="true">/</span>
+      <span aria-current="page">{{ page.title }}</span>
+    </nav>
+    {% set toc = page.toc %}
+    {% set first = toc | first %}
+    {% if first and first.level == 1 %}
+      {% set toc = first.children %}
+    {% endif %}
+    {% if toc %}
+      <details class="gx-mobile-toc">
+        <summary>Dans cette page</summary>
+        <ul>
+          {% for item in toc %}
+            <li><a href="{{ item.url }}">{{ item.title }}</a></li>
+          {% endfor %}
+        </ul>
+      </details>
+    {% endif %}
+  {% endif %}
+  {{ super() }}
+{% endblock %}
