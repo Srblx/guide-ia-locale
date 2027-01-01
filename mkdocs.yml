@@ -4,6 +4,8 @@ site_url: https://srblx.github.io/guide-ia-locale/
 repo_url: https://github.com/Srblx/guide-ia-locale
 repo_name: Srblx/guide-ia-locale
 edit_uri: edit/main/docs/
+exclude_docs: |
+  /assets/ASRBL-Brand-Kit/
 
 theme:
   name: material
@@ -88,6 +90,12 @@ extra:
     - icon: material/forum
       link: https://github.com/Srblx/guide-ia-locale/discussions
       name: GitHub Discussions
+    - icon: material/code-tags
+      link: https://dev.aserbelloni.fr
+      name: ASRBL Dev
+    - icon: material/briefcase-outline
+      link: https://portfolio.aserbelloni.fr
+      name: Portfolio ASRBL
 
 nav:
   - Accueil: index.md

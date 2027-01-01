@@ -2,6 +2,8 @@
 
 Site Markdown avec MkDocs Material, GitHub Pages et intégration Giscus facultative.
 
+Autres projets ASRBL — [Dev](https://dev.aserbelloni.fr) · [Portfolio](https://portfolio.aserbelloni.fr).
+
 ## Publication
 1. Créer un dépôt GitHub public vide nommé `guide-ia-locale`.
 2. Décompresser cette archive. Envoyer **tout le contenu**, y compris `.github` et `.gitignore`, à la racine du dépôt. Le plus fiable est Git :

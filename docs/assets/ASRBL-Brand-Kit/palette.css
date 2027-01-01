@@ -1,0 +1,8 @@
+/* ASRBL — couleurs officielles du kit */
+:root {
+  --asrbl-violet-clair: #B980FF;
+  --asrbl-violet: #8B45F5;
+  --asrbl-blanc: #F5F3FF;
+  --asrbl-noir: #050412;
+  --asrbl-gradient: linear-gradient(135deg, #B980FF, #8B45F5);
+}
